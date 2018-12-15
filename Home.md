@@ -1,1 +1,1 @@
-Welcome to the dz wiki!
+黑洞研究所 最新地址发布页# 
